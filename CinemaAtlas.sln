@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CinemaAtlas.Core", "src\CinemaAtlas.Core\CinemaAtlas.Core.csproj", "{3A3C8A3A-2C9E-4B03-ACFD-4B6A0F7E3D01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CinemaAtlas.App", "src\CinemaAtlas.App\CinemaAtlas.App.csproj", "{A3A0E7F7-5D93-45B8-AB2B-7A0EF4BBF4C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CinemaAtlas.Tests", "tests\CinemaAtlas.Tests\CinemaAtlas.Tests.csproj", "{D4BC0B3E-6F8B-44D7-927A-35E0BE9BA3C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A3C8A3A-2C9E-4B03-ACFD-4B6A0F7E3D01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A3C8A3A-2C9E-4B03-ACFD-4B6A0F7E3D01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A3C8A3A-2C9E-4B03-ACFD-4B6A0F7E3D01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A3C8A3A-2C9E-4B03-ACFD-4B6A0F7E3D01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3A0E7F7-5D93-45B8-AB2B-7A0EF4BBF4C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A0E7F7-5D93-45B8-AB2B-7A0EF4BBF4C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A0E7F7-5D93-45B8-AB2B-7A0EF4BBF4C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A0E7F7-5D93-45B8-AB2B-7A0EF4BBF4C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4BC0B3E-6F8B-44D7-927A-35E0BE9BA3C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4BC0B3E-6F8B-44D7-927A-35E0BE9BA3C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4BC0B3E-6F8B-44D7-927A-35E0BE9BA3C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4BC0B3E-6F8B-44D7-927A-35E0BE9BA3C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
